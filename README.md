@@ -15,15 +15,14 @@
 
 ## :sassy_man:  About me
 
-- 🔭 I’m currently working on `Freelance` Thanks for dropping by! I like to `Code` and `Learn` to `build the next generation applications`.
-- :school: I am  `Studied` at IJSE-Institute of Software Engineering... <img align="right" alt="GIF" src="https://github.com/Pasan-Pahasara/md-alpha/blob/main/image.gif?raw=true" width="300" height="300" style="max-width: 100%;">
-- 🌱 I’m currently learning `Computer Science` and `Software Engineering`.
-- :technologist: I love using Software as a solution for every `Problem`.
-- :computer: I am a competitive programmer mainly at `Codeforces`.
-- :nerd_face: Always `learning new things`
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with Coding.
-- 🌱 Currently learning `Flutter`, `Dart`, `React`, `Nest`, `Express`, `Firebase` & `PostgreSQL`.
+- 🔭 I'm currently working as a **Software Engineer** at Shopbook.lk, building cross-platform mobile apps with `React Native` — and taking on select freelance/independent projects on the side. <img align="right" alt="GIF" src="https://github.com/Pasan-Pahasara/md-alpha/blob/main/image.gif?raw=true" width="300" height="300" style="max-width: 100%;">
+- 🚀 **Solo-building** and shipping apps end-to-end — from code to the `App Store` and `Google Play`.
+- 🎓 Pursuing a **BEng in Software Engineering** at London Metropolitan University.
+- :computer: Competitive programmer mainly at `Codeforces` — sharpening problem-solving skills through contests.
+- :technologist: Tech stack: `React Native`, `Flutter`, `React`, `Nest`, `Express`, `Firebase`, `Supabase` & `PostgreSQL`.
+- 🌱 Currently deepening my knowledge in `Cloud Infrastructure` and `Scalable Backend Architecture`.
+- 👯 I'm looking to collaborate on mobile/web products, especially anything involving `React Native` or `Flutter`.
+- 🤝 Always happy to talk `code`, `architecture`, or `startup ideas` — feel free to reach out.
   <br>
 <div>
 
