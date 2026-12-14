@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="A thermal receipt printing Pasan's stack: React Native and Expo, Flutter and Dart, TypeScript, NestJS and Express, Firebase and Supabase, PostgreSQL. Platforms: iOS, Android and Web.">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="640" rx="26"/></clipPath>
+    <clipPath id="slot"><rect x="700" y="104" width="440" height="540"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".16"/></pattern>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9D6CC"/>
+      <stop offset=".06" stop-color="#F7F5EE"/>
+      <stop offset="1" stop-color="#F7F5EE"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes print{
+      0%{transform:translateY(-490px);opacity:1;animation-timing-function:steps(56,end)}
+      42%{transform:translateY(0);opacity:1;animation-timing-function:linear}
+      90%{transform:translateY(0);opacity:1;animation-timing-function:ease-in}
+      100%{transform:translateY(120px);opacity:0}
+    }
+    .receipt{animation:print 16s infinite}
+    @keyframes led{0%,42%{fill:#FBBF24}43%,100%{fill:#34D399}}
+    .led{animation:led 16s steps(1) infinite}
+    @keyframes ledblink{0%,100%{opacity:1}50%{opacity:.3}}
+    .ledb{animation:ledblink .5s linear infinite}
+    @keyframes shake{0%,42%{transform:translateY(0)}1%,3%,5%,7%,9%,11%,13%,15%,17%,19%,21%,23%,25%,27%,29%,31%,33%,35%,37%,39%,41%{transform:translateY(1px)}43%,100%{transform:translateY(0)}}
+    .printer{animation:shake 16s linear infinite}
+    @keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(80px,50px)}}
+    @keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-90px,-40px)}}
+    .b1{animation:drift1 16s ease-in-out infinite}
+    .b2{animation:drift2 20s ease-in-out infinite}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    .u1{animation:up .7s ease-out .1s both}
+    .u2{animation:up .7s ease-out .3s both}
+    .u3{animation:up .7s ease-out .5s both}
+    .u4{animation:up .7s ease-out .7s both}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="640" fill="#0B0F17"/>
+    <g filter="url(#blur)" opacity=".5">
+      <circle class="b1" cx="120" cy="560" r="170" fill="#6D28D9"/>
+      <circle class="b2" cx="980" cy="120" r="170" fill="#0E75B6"/>
+    </g>
+    <rect width="1200" height="640" fill="url(#dots)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="639" rx="26" fill="none" stroke="#1F2937"/>
+
+  <!-- left: copy -->
+  <text x="72" y="210" class="mono u1" font-size="14" letter-spacing="2.5" fill="#5BCDEC">ORDER #2021-NOW</text>
+  <g class="sans u2" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F9FAFB">
+    <text x="68" y="284">The stack,</text>
+    <text x="68" y="352">printed fresh.</text>
+  </g>
+  <g class="sans u3" font-size="20" fill="#94A3B8">
+    <text x="72" y="408">I build point-of-sale software for a living,</text>
+    <text x="72" y="438">so here is my toolkit the way a thermal</text>
+    <text x="72" y="468">printer would hand it to you.</text>
+  </g>
+
+  <!-- right: receipt -->
+  <g clip-path="url(#slot)">
+    <g class="receipt">
+      <g transform="translate(760 104)">
+        <path fill="#000" opacity=".3" transform="translate(8 8)" d="M0 0H320V470H0Z"/>
+        <path fill="url(#paper)" d="M0 0H320V470L310 480L300 470L290 480L280 470L270 480L260 470L250 480L240 470L230 480L220 470L210 480L200 470L190 480L180 470L170 480L160 470L150 480L140 470L130 480L120 470L110 480L100 470L90 480L80 470L70 480L60 470L50 480L40 470L30 480L20 470L10 480L0 470Z"/>
+
+        <g class="mono" fill="#111827" font-size="13">
+          <text x="160" y="48" text-anchor="middle" font-size="21" font-weight="700" letter-spacing="3">PAHASARA.DEV</text>
+          <text x="160" y="68" text-anchor="middle" font-size="10.5" letter-spacing="1">SOFTWARE ENGINEER · COLOMBO, LK</text>
+          <line x1="24" x2="296" y1="84" y2="84" stroke="#111827" stroke-dasharray="4 4"/>
+          <text x="24" y="106" font-size="11">ORDER #2021-NOW</text>
+          <text x="296" y="106" font-size="11" text-anchor="end">CASHIER: PASAN</text>
+          <line x1="24" x2="296" y1="120" y2="120" stroke="#111827" stroke-dasharray="4 4"/>
+
+          <text x="24" y="148">1x React Native + Expo</text><text x="296" y="148" text-anchor="end" font-weight="700">SHIPPED</text>
+          <text x="24" y="172">1x Flutter + Dart</text><text x="296" y="172" text-anchor="end" font-weight="700">SHIPPED</text>
+          <text x="24" y="196">1x TypeScript</text><text x="296" y="196" text-anchor="end" font-weight="700">DAILY</text>
+          <text x="24" y="220">1x NestJS + Express</text><text x="296" y="220" text-anchor="end" font-weight="700">READY</text>
+          <text x="24" y="244">1x Firebase + Supabase</text><text x="296" y="244" text-anchor="end" font-weight="700">READY</text>
+          <text x="24" y="268">1x PostgreSQL</text><text x="296" y="268" text-anchor="end" font-weight="700">READY</text>
+
+          <line x1="24" x2="296" y1="286" y2="286" stroke="#111827" stroke-dasharray="4 4"/>
+          <text x="24" y="310">PLATFORMS</text><text x="296" y="310" text-anchor="end">iOS · ANDROID · WEB</text>
+          <text x="24" y="334">BUGS</text><text x="296" y="334" text-anchor="end">0.00*</text>
+          <text x="24" y="362" font-size="17" font-weight="700">TOTAL</text><text x="296" y="362" text-anchor="end" font-size="17" font-weight="700">IN STORES</text>
+          <line x1="24" x2="296" y1="378" y2="378" stroke="#111827" stroke-dasharray="4 4"/>
+          <text x="160" y="396" text-anchor="middle" font-size="9.5">* terms and conditions apply</text>
+          <line x1="60" x2="260" y1="421" y2="421" stroke="#111827" stroke-width="30" stroke-dasharray="2 2 4 1 1 3 2 1 3 2 1 1 4 2 1 2 3 1"/>
+          <text x="160" y="456" text-anchor="middle" font-size="10.5" letter-spacing="1.5">THANK YOU, COME AGAIN</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- printer -->
+  <g class="printer">
+    <rect x="726" y="40" width="388" height="72" rx="16" fill="#1F2937" stroke="#334155" stroke-width="1.5"/>
+    <rect x="746" y="96" width="348" height="9" rx="4.5" fill="#05070B"/>
+    <text x="750" y="76" class="mono" font-size="12" letter-spacing="2" fill="#94A3B8">THERMAL · 80MM</text>
+    <g class="ledb"><circle class="led" cx="1088" cy="72" r="5" fill="#34D399"/></g>
+    <rect x="1040" y="67" width="30" height="10" rx="5" fill="#334155"/>
+  </g>
+</svg>
