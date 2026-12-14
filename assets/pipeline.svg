@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="Release pipeline: plan, code, review, build, ship.">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="230" rx="26"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".16"/></pattern>
+  </defs>
+
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes bar{0%{transform:scaleX(0);opacity:1}80%{transform:scaleX(1);opacity:1}94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+    .bar{transform-box:fill-box;transform-origin:left center;animation:bar 10s linear infinite}
+    @keyframes head{0%{transform:translateX(0);opacity:1}80%{transform:translateX(920px);opacity:1}94%{transform:translateX(920px);opacity:1}100%{transform:translateX(920px);opacity:0}}
+    .head{animation:head 10s linear infinite}
+    @keyframes n0{0%,94%{fill:#34D399;stroke:#34D399}100%{fill:#111827;stroke:#334155}}
+    @keyframes n1{0%,19%{fill:#111827;stroke:#334155}21%,94%{fill:#34D399;stroke:#34D399}100%{fill:#111827;stroke:#334155}}
+    @keyframes n2{0%,39%{fill:#111827;stroke:#334155}41%,94%{fill:#34D399;stroke:#34D399}100%{fill:#111827;stroke:#334155}}
+    @keyframes n3{0%,59%{fill:#111827;stroke:#334155}61%,94%{fill:#34D399;stroke:#34D399}100%{fill:#111827;stroke:#334155}}
+    @keyframes n4{0%,79%{fill:#111827;stroke:#334155}81%,94%{fill:#34D399;stroke:#34D399}100%{fill:#111827;stroke:#334155}}
+    .n0{animation:n0 10s linear infinite}.n1{animation:n1 10s linear infinite}.n2{animation:n2 10s linear infinite}.n3{animation:n3 10s linear infinite}.n4{animation:n4 10s linear infinite}
+    @keyframes c0{0%,94%{opacity:1}100%{opacity:0}}
+    @keyframes c1{0%,19%{opacity:0}21%,94%{opacity:1}100%{opacity:0}}
+    @keyframes c2{0%,39%{opacity:0}41%,94%{opacity:1}100%{opacity:0}}
+    @keyframes c3{0%,59%{opacity:0}61%,94%{opacity:1}100%{opacity:0}}
+    @keyframes c4{0%,79%{opacity:0}81%,94%{opacity:1}100%{opacity:0}}
+    .c0{animation:c0 10s linear infinite}.c1{animation:c1 10s linear infinite}.c2{animation:c2 10s linear infinite}.c3{animation:c3 10s linear infinite}.c4{animation:c4 10s linear infinite}
+    @keyframes ring{0%,79%{transform:scale(1);opacity:0}81%{transform:scale(1);opacity:.7}94%,100%{transform:scale(2.2);opacity:0}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 10s ease-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    .pulse{animation:pulse 1.6s ease-in-out infinite}
+    @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(120px,10px)}}
+    .b1{animation:drift 16s ease-in-out infinite}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="230" fill="#0B0F17"/>
+    <g filter="url(#blur)" opacity=".4">
+      <circle class="b1" cx="200" cy="230" r="140" fill="#059669"/>
+      <circle cx="1080" cy="0" r="130" fill="#0E75B6"/>
+    </g>
+    <rect width="1200" height="230" fill="url(#dots)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="229" rx="26" fill="none" stroke="#1F2937"/>
+
+  <text x="48" y="52" class="mono" font-size="14" letter-spacing="2.5" fill="#34D399">RELEASE PIPELINE</text>
+  <circle class="pulse" cx="962" cy="47" r="5" fill="#34D399"/>
+  <text x="1152" y="52" class="mono" font-size="13" letter-spacing="2" fill="#94A3B8" text-anchor="end">STATUS: SHIPPING</text>
+
+  <!-- track -->
+  <rect x="140" y="116" width="920" height="4" rx="2" fill="#1F2937"/>
+  <rect class="bar" x="140" y="116" width="920" height="4" rx="2" fill="#34D399"/>
+  <g class="head">
+    <circle cx="140" cy="118" r="9" fill="#34D399" filter="url(#glow)"/>
+    <circle cx="140" cy="118" r="4" fill="#ECFDF5"/>
+  </g>
+
+  <!-- nodes -->
+  <circle class="ring" cx="1060" cy="118" r="28" fill="none" stroke="#34D399" stroke-width="3"/>
+  <g stroke-width="2">
+    <circle class="n0" cx="140" cy="118" r="28" fill="#111827" stroke="#334155"/>
+    <circle class="n1" cx="370" cy="118" r="28" fill="#111827" stroke="#334155"/>
+    <circle class="n2" cx="600" cy="118" r="28" fill="#111827" stroke="#334155"/>
+    <circle class="n3" cx="830" cy="118" r="28" fill="#111827" stroke="#334155"/>
+    <circle class="n4" cx="1060" cy="118" r="28" fill="#111827" stroke="#334155"/>
+  </g>
+  <g fill="none" stroke="#05070B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="c0" d="M128 119l8 8 16-17"/>
+    <path class="c1" d="M358 119l8 8 16-17"/>
+    <path class="c2" d="M588 119l8 8 16-17"/>
+    <path class="c3" d="M818 119l8 8 16-17"/>
+    <path class="c4" d="M1048 119l8 8 16-17"/>
+  </g>
+
+  <g class="mono" font-size="14" font-weight="700" letter-spacing="2.5" fill="#E5E7EB" text-anchor="middle">
+    <text x="140" y="178">PLAN</text>
+    <text x="370" y="178">CODE</text>
+    <text x="600" y="178">REVIEW</text>
+    <text x="830" y="178">BUILD</text>
+    <text x="1060" y="178">SHIP</text>
+  </g>
+  <g class="mono" font-size="11" letter-spacing="1" fill="#64748B" text-anchor="middle">
+    <text x="140" y="198">scope it</text>
+    <text x="370" y="198">write it</text>
+    <text x="600" y="198">check it</text>
+    <text x="830" y="198">sign it</text>
+    <text x="1060" y="198">stores</text>
+  </g>
+</svg>
